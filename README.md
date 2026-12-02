@@ -1,13 +1,10 @@
-<!-- README.md do repositório público de downloads (ex.: quoteslice-releases).
-     Troque os textos entre [colchetes]. -->
-
 # QuoteSlice
 
 **Professional quotes in minutes. Right on your computer.**
 
 QuoteSlice is a simple Windows app for freelancers and small businesses. Add your customers and products once, build a quote, and export a clean PDF to send.
 
-[**Download the latest version**](../../releases/latest)  ·  [Get Plus or Pro]([LINK_DO_GUMROAD_OU_CARRD])
+[**Download the latest version**](../../releases/latest)  ·  [Get Plus or Pro](https://YOUR-SITE/#pricing)
 
 ## What you can do
 
@@ -26,7 +23,7 @@ QuoteSlice is a simple Windows app for freelancers and small businesses. Add you
 | Customers | 10 | 50 | Unlimited |
 | Products | 20 | 100 | Unlimited |
 
-Paid plans are a one-time payment. No subscription. Your license key works on up to 5 of your computers.
+Paid plans are a one-time payment. No subscription. Your license key works on up to 5 of your computers. Payments are handled by Creem.
 
 ## Install
 
@@ -50,8 +47,8 @@ Your customers, products and quotes are stored only on your computer. See the Te
 
 ## Support
 
-Questions or problems? Write to [thecleverson@proton.me] or open an [issue](../../issues).
+Questions or problems? Write to support@quoteslice.app or open an [issue](../../issues).
 
 ## License
 
-QuoteSlice is proprietary software. This repository only hosts the installers.
+QuoteSlice is proprietary software. This repository only hosts the installers. See [LICENSE](LICENSE).
