@@ -9,7 +9,7 @@
 - 
 
 ### Install
-Download **QuoteSlice-Setup-X.Y.Z.exe** below and run it. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
+Download **QuoteSlice-Setup.exe** below and run it. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
 
 Windows 10 or 11, 64-bit. Your existing data is kept when you update.
 

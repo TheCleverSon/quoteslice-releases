@@ -4,7 +4,7 @@
 
 QuoteSlice is a simple Windows app for freelancers and small businesses. Add your customers and products once, build a quote, and export a clean PDF to send.
 
-[**Download the latest version**](../../releases/latest)  ·  [Get Plus or Pro](https://YOUR-SITE/#pricing)
+[**Download the latest version**](../../releases/latest)  ·  [Get Plus or Pro](https://thecleverson.online/quoteslice/#pricing)
 
 ## What you can do
 
@@ -27,12 +27,12 @@ Paid plans are a one-time payment. No subscription. Your license key works on up
 
 ## Install
 
-1. Open [Releases](../../releases/latest) and download `QuoteSlice-Setup-x.y.z.exe`.
+1. Open [Releases](../../releases/latest) and download `QuoteSlice-Setup.exe`.
 2. Run the installer.
 3. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. This message appears for new apps that are not yet widely downloaded.
 4. Open QuoteSlice. A short tour will guide you through your first quote.
 
-**Requirements:** Windows 10 or 11, 64-bit.
+**Requirements:** Windows 10 or 11, 64-bit. The macOS and Linux versions are coming soon.
 
 ## Activate a paid plan
 
@@ -47,7 +47,7 @@ Your customers, products and quotes are stored only on your computer. See the Te
 
 ## Support
 
-Questions or problems? Write to support@quoteslice.app or open an [issue](../../issues).
+Questions or problems? Write to thecleverson@proton.me or open an [issue](../../issues).
 
 ## License
 
